@@ -80,6 +80,7 @@ ModelAudit 内置 8 个 MCP 工具，无缝融入 AI 工作流：
 
 <div align="center">
 <br/>
-<p><a href="https://github.com/liuxiaotong/model-audit">GitHub</a> · <a href="https://pypi.org/project/knowlyr-modelaudit/">PyPI</a></p>
-<sub><a href="https://github.com/liuxiaotong">knowlyr</a> — LLM 蒸馏检测与模型指纹审计 · 统计取证</sub>
+<p><a href="https://knowlyr.com/opensource/model-audit.html">官网介绍</a> · <a href="https://github.com/knowlyr/model-audit">GitHub</a> · <a href="https://pypi.org/project/knowlyr-modelaudit/">PyPI</a></p>
+<sub>ModelAudit — LLM 蒸馏检测与模型指纹审计 · 统计取证</sub><br/>
+<sub>Built by <a href="https://github.com/knowlyr">Knowlyr（集识光年）</a> · <a href="https://knowlyr.com">knowlyr.com</a> · <a href="https://knowlyrlab.com">Seven Eighths Lab</a></sub>
 </div>
