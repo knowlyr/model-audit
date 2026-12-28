@@ -199,7 +199,7 @@ def _generate_detailed_report(result: AuditResult) -> str:
     # ── 页脚 ──
     lines.append("---")
     lines.append("")
-    lines.append("由 [knowlyr-modelaudit](https://github.com/liuxiaotong/model-audit) 生成")
+    lines.append("由 [knowlyr-modelaudit](https://github.com/knowlyr/model-audit) 生成")
     lines.append("")
 
     return "\n".join(lines)
@@ -721,7 +721,7 @@ def _generate_basic_report(result: AuditResult) -> str:
         "",
         "---",
         "",
-        "由 [knowlyr-modelaudit](https://github.com/liuxiaotong/model-audit) 生成",
+        "由 [knowlyr-modelaudit](https://github.com/knowlyr/model-audit) 生成",
     ])
 
     return "\n".join(lines)

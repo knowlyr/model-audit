@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
 authors = [
-    { name = "Liu Kai", email = "mrliukai@gmail.com" }
+    { name = "Knowlyr" }
 ]
 keywords = [
     "llm", "model-fingerprint", "distillation-detection",
@@ -54,10 +54,10 @@ knowlyr-modelaudit = "modelaudit.cli:main"
 knowlyr-modelaudit = "modelaudit.mcp_server:serve"
 
 [project.urls]
-Homepage = "https://github.com/liuxiaotong/model-audit"
-Documentation = "https://github.com/liuxiaotong/model-audit#readme"
-Repository = "https://github.com/liuxiaotong/model-audit"
-Issues = "https://github.com/liuxiaotong/model-audit/issues"
+Homepage = "https://knowlyr.com/opensource/model-audit.html"
+Documentation = "https://github.com/knowlyr/model-audit#readme"
+Repository = "https://github.com/knowlyr/model-audit"
+Issues = "https://github.com/knowlyr/model-audit/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/modelaudit"]
