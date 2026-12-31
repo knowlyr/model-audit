@@ -340,12 +340,12 @@ graph LR
 
 | 层 | 项目 | 说明 | 仓库 |
 |:---|:---|:---|:---|
-| 发现 | **AI Dataset Radar** | 数据集竞争情报、趋势分析 | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
-| 分析 | **DataRecipe** | 逆向分析、Schema 提取、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
+| 发现 | **AI Dataset Radar** | 数据集动态追踪、趋势分析 | [GitHub](https://github.com/knowlyr/ai-dataset-radar) |
+| 分析 | **DataRecipe** | Schema 与 Rubric 解析、成本估算 | [GitHub](https://github.com/knowlyr/data-recipe) |
 | 生产 | **DataSynth** / **DataLabel** | LLM 批量合成 / 轻量标注 | [GitHub](https://github.com/knowlyr/data-synth) · [GitHub](https://github.com/knowlyr/data-label) |
 | 质量 | **DataCheck** | 规则验证、重复检测、分布分析 | [GitHub](https://github.com/knowlyr/data-check) |
 | 审计 | **ModelAudit** | 蒸馏检测 · 模型指纹 · 统计取证 | 当前项目 |
-| 身份 | **knowlyr-id** | 身份系统 + AI 员工运行时 | — |
+| 身份 | **knowlyr-id** | 身份与治理层 | — |
 | 协商 | **ensoul** | 对抗式多智能体协商 · 持久记忆进化 · MCP 原生 | [GitHub](https://github.com/knowlyr/ensoul) |
 | 训练 | **knowlyr-gym** | Gymnasium 风格 RL 框架 · 过程奖励模型 · SFT/DPO/GRPO | [GitHub](https://github.com/knowlyr/knowlyr-gym) |
 
